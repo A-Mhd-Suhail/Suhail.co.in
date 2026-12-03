@@ -131,7 +131,7 @@ export const projects: Project[] = [
     tech: ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "Firebase Authentication", "Cloud Firestore", "Leaflet", "QRCode React", "SimpleWebAuthn"],
     links: { demo: "https://unitedmedication.vercel.app/", repo: "https://github.com/A-Mhd-Suhail/United-Medication" },
     screenshots: [
-      { src: "/projects/united-medication/hero.webp", alt: "United Medication landing page: Healthcare Without Boundaries, over a hospital lobby", width: 2000, height: 1157, caption: "Healthcare Without Boundaries. One network, every health journey" },
+      { src: "/projects/united-medication/hero-v2.webp", alt: "United Medication landing page: Healthcare Without Boundaries, over a hospital lobby", width: 2000, height: 1157, caption: "Healthcare Without Boundaries. One network, every health journey" },
     ],
     todo: ["Your exact contribution to United Medication", "More screenshots for the gallery"],
     visibility: "public",
